@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>Gym Website</title>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg py-3 mt-4">
+    <div class="container">
+      <!-- Brand -->
+      <a class="navbar-brand fit fw-bold text-white" href="#">
+        <i class="fas fa-dumbbell me-2 text-danger"></i> FitHack
+      </a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+  aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+  <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+</button>
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav px-2 gap-2 d-flex flex-column flex-lg-row text-start text-lg-center mx-lg-auto">
+          <li class="nav-item">
+            <a class="nav-link text-danger" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#about">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#program">Program</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#membership">Membership</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#testimonials">Testimonials</a>
+          </li>
+        </ul>
+
+        <!-- Sign Up Button -->
+        <button class="btn btn-danger">Sign Up</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="container col-xxl-8 px-4 ">
+    <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+      
+      <!-- Hero Image -->
+      <div class="col-10 col-sm-8 col-lg-6" data-aos="fade-right" data-aos-duration="2000">
+        <img src="img/start-2-removebg-preview.png" class="d-block mx-lg-auto img-fluid" alt="Fitness Hero" width="400" height="200" loading="lazy">
+      </div>
+      
+      <!-- Hero Text -->
+      <div class="col-lg-6"data-aos="fade-left" data-aos-duration="2000">
+        <h1 class="display-5 fw-bold text-white lh-1 mb-3" >
+          GET HEALTHY BODY<br>
+          WITH THE PERFECT EXERCISES
+        </h1>
+        <p class="lead">
+          We are always here to help you build a healthy body and a strong mind through the power of fitness and proper training.
+        </p>
+        <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+          <button type="button" class="btn btn-danger btn-lg px-4 me-md-2">Get Started</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+<section class="stats-section py-3 mb-5 ">
+  <div class="container">
+    <div class="row text-center text-white g-4">
+
+      <div class="col-md-4">
+        <h2 class="fw-bold display-6">105+</h2>
+        <p class="fs-5 mb-0">Expert Trainers</p>
+      </div>
+
+      <div class="col-md-4">
+        <h2 class="fw-bold display-6">970+</h2>
+        <p class="fs-5 mb-0">Members Joined</p>
+      </div>
+
+      <div class="col-md-4">
+        <h2 class="fw-bold display-6">135+</h2>
+        <p class="fs-5 mb-0">Fitness Programs</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="container-fluid col-xxl-8 px-4 goal">
+  <div class="row align-items-center g-5 py-5">
+    <!-- Hero Image -->
+    <div class="col-10 col-sm-8 col-lg-6" data-aos="zoom-in" data-aos-duration="2000">
+      <img src="img/failing-2.jpg" class="d-block mx-lg-auto img-fluid" alt="Fitness Hero" width="400" height="200" loading="lazy">
+    </div>
+    
+    <!-- Hero Text -->
+    <div class="col-lg-6" data-aos="zoom-in" data-aos-duration="2000">
+      <h1 class="display-5 fw-bold text-white lh-1 mb-3 reach">
+       Get Ready To Reach <br> Your Fitness Goals
+      </h1>
+      <p class="lead">
+        We are a gym that is committed to helping people reach their fitness goals. We offer a variety of theirs programs and services to fit your needs, whether you are a experienced athlete.
+We believe that everyone should have access to the benefits of exercise make it happen.
+      </p>
+      <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+        <button type="button" class="btn btn-danger btn-lg px-4 me-md-2">Free Trial Today</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Programs Section -->
+    <section class="programs-section" data-aos="fade-up" data-aos-duration="2000">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-5">
+                    <h2 class="program-header">The Best Programs We Offer For You</h2>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-3 col-md-6">
+                    <div class="program-card">
+                        <div class="program-icon">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <h3>Strength Training</h3>
+                        <p>Our trainers will design that a progressive workout plans that proper achieve gains strength.</p>
+                        <button class="learn-more-btn">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="program-card">
+                        <div class="program-icon">
+                            <i class="fas fa-om"></i>
+                        </div>
+                        <h3>Basic Yoga</h3>
+                        <p>This program combines yoga with cardio & strength training to help lose weight & fitness.</p>
+                        <button class="learn-more-btn">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="program-card featured">
+                        <div class="program-icon">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                        <h3>Body Building</h3>
+                        <p>For those looking to increase strength build lean muscle, our strength & muscle.</p>
+                        <button class="learn-more-btn">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="program-card">
+                        <div class="program-icon">
+                            <i class="fas fa-running"></i>
+                        </div>
+                        <h3>Weight Loss</h3>
+                        <p>our weight loss programs are designed to help you make sustainable lifestyle changes.</p>
+                        <button class="learn-more-btn">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+<section class="services-section py-5" data-aos="zoom-in-down" data-aos-duration="2000">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Left Side: Text -->
+      <div class="col-lg-6">
+        <h3 class="mb-4">Why Should People <br> Choose FitHack Services</h3>
+
+        <div class="service-item d-flex mb-3">
+          <div class="service-icon me-3">
+            <i class="fas fa-check text-danger fs-4"></i>
+          </div>
+          <div class="service-content">
+            <h4 class="mb-1">Personal Training</h4>
+            <p>Our personal trainers can help you create a personalized fitness plan and track your progress.</p>
+          </div>
+        </div>
+
+        <div class="service-item d-flex mb-3">
+          <div class="service-icon me-3">
+            <i class="fas fa-check text-danger fs-4"></i>
+          </div>
+          <div class="service-content">
+            <h4 class="mb-1">Expert Trainer</h4>
+            <p>Our gym is proud to offer a team of highly skilled and certified trainers to help you achieve your health & fitness goals.</p>
+          </div>
+        </div>
+
+        <div class="service-item d-flex mb-4">
+          <div class="service-icon me-3">
+            <i class="fas fa-check text-danger fs-4"></i>
+          </div>
+          <div class="service-content">
+            <h4 class="mb-1">Flexible Time</h4>
+            <p>Fitness classes offered during early mornings or late evenings to fit your schedule.</p>
+          </div>
+        </div>
+
+        <button class="btn btn-danger">Join Today</button>
+      </div>
+
+      <!-- Right Side: Image -->
+      <div class="col-lg-6 text-center mt-4 mt-lg-0">
+        <img src="img/environment.jpg" alt="Our Services" class="d-block mx-lg-auto img-fluid" alt="Fitness Hero" width="400" height="200" loading="lazy" />
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="programs-section py-5"data-aos="zoom-out-up" data-aos-duration="2000">
+  <div class="container">
+  <!-- Section Header -->
+<div class="row mb-5 justify-content-center text-center" >
+  <div class="col-lg-8">
+    <h2 class="program-header">Plans That Match Your Goals</h2>
+    <p class="text-white">Choose from a variety of membership plans tailored to your fitness needs and level.</p>
+  </div>
+</div>
+    <!-- Pricing Plans -->
+    <div class="row g-4">
+      <!-- Basic Plan -->
+      <div class="col-lg-4 col-md-6">
+        <div class="program-card text-center p-4 h-100">
+          <h4 class="fw-bold text-uppercase text-white">Basic Plan</h4>
+          <h2 class="text-white">$29<span class="fs-6">/mo</span></h2>
+          <hr class="border-light">
+          <ul class="list-unstyled my-4 text-start px-3 text-white">
+            <li>✔ Access to gym floor</li>
+            <li>✔ 2 Group classes/week</li>
+            <li>✔ Locker room access</li>
+          </ul>
+          <button class="btn btn-outline-light">
+           Join Now <i class="fas fa-arrow-right ms-1"></i>
+          </button>
+        </div>
+      </div>
+
+    <!-- Pro Plan -->
+<div class="col-lg-4 col-md-6">
+  <div class="program-card pro-card text-center p-4 h-100">
+    <h4 class="fw-bold text-uppercase">Pro Plan</h4>
+    <h2>$49<span class="fs-6">/mo</span></h2>
+    <hr>
+    <ul class="list-unstyled my-4 text-start px-3">
+      <li>✔ Everything in Basic</li>
+      <li>✔ 5 Group classes/week</li>
+      <li>✔ 1 Personal training/month</li>
+    </ul>
+    <button class="btn btn-outline-light">
+      Join Now <i class="fas fa-arrow-right ms-1"></i>
+    </button>
+  </div>
+</div>
+      <!-- Elite Plan -->
+      <div class="col-lg-4 col-md-6">
+        <div class="program-card text-center p-4 h-100">
+          <h4 class="fw-bold text-uppercase text-white">Elite Plan</h4>
+          <h2 class="text-white">$79<span class="fs-6">/mo</span></h2>
+          <hr class="border-light">
+          <ul class="list-unstyled my-4 text-start px-3 text-white">
+            <li>✔  All Pro features</li>
+            <li>✔  Unlimited classes</li>
+            <li>✔ Dedicated coach & plan</li>
+          </ul>
+          <button class="btn btn-outline-light">
+           Join Now <i class="fas fa-arrow-right ms-1"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimony Section -->
+<section id="testimony" class="py-5" data-aos="zoom-out-up" data-aos-duration="2000" style="background-color:linear-gradient(135deg, #1a1a2e 0%, #16213e 25%, #0f3460 50%, #e94560 100%)">
+  <div class="container text-center text-white">
+    
+    <!-- Heading -->
+    <h2 class="fw-bold mb-3">
+      What Our Happy Clients Says About Us</span>
+    </h2>
+    <!-- Testimonial Carousel -->
+    <div id="testimonyCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <!-- Testimonial 1 -->
+        <div class="carousel-item active">
+          <div class="d-flex justify-content-center">
+            <div class="col-md-6 text-center">
+              <img src="img/pic-1.png" alt="Member 1" class="rounded-circle mb-4 border border-danger border-3" width="120" height="120">
+              <h5 class="fw-semibold">John Doe</h5>
+              <p class="text-white">"FitHack has completely transformed my fitness journey. The trainers are incredibly supportive, and the community is amazing!"</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="carousel-item">
+          <div class="d-flex justify-content-center">
+            <div class="col-md-6 text-center">
+              <img src="img/pic-2.png" alt="Member 2" class="rounded-circle mb-4 border border-danger border-3" width="120" height="120">
+              <h5 class="fw-semibold">Jane Smith</h5>
+              <p class="text-white">"I love the variety of classes and the personalized training I receive at FitHack. It's more than a gym—it's a lifestyle!"</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="carousel-item">
+          <div class="d-flex justify-content-center">
+            <div class="col-md-6 text-center">
+              <img src="img/pic-3.png" alt="Member 3" class="rounded-circle mb-4 border border-danger border-3" width="120" height="120">
+              <h5 class="fw-semibold">Michael Lee</h5>
+              <p class="text-white">"The coaches at FitHack have helped me push through plateaus and stay motivated. I’m in the best shape of my life!"</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Carousel Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonyCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true" style="background-color: #ff4d4d; border-radius: 50%; padding: 10px;"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonyCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true" style="background-color: #ff4d4d; border-radius: 50%; padding: 10px;"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+
+<!-- Footer Section -->
+<footer class="bg-dark text-white py-5">
+  <div class="container">
+    <div class="row">
+
+      <!-- About -->
+      <div class="col-lg-4 mb-4 mb-lg-0">
+        <h5 class="fw-bold"><span class="text-danger">FitHack</span></h5>
+        <p>Your journey to a healthier, fitter lifestyle starts here. Join our community today!</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-lg-4 mb-4 mb-lg-0">
+        <h5 class="fw-bold">Quick <span class="text-danger">Links</span></h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Home</a></li>
+          <li><a href="#" class="text-white text-decoration-none">About</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Trainers</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Pricing</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Testimony</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div class="col-lg-4">
+        <h5 class="fw-bold">Follow <span class="text-danger">Us</span></h5>
+        <ul class="list-unstyled d-flex gap-3">
+          <li><a href="#" class="text-white fs-5"><i class="bi bi-facebook"></i></a></li>
+          <li><a href="#" class="text-white fs-5"><i class="bi bi-twitter"></i></a></li>
+          <li><a href="#" class="text-white fs-5"><i class="bi bi-instagram"></i></a></li>
+          <li><a href="#" class="text-white fs-5"><i class="bi bi-linkedin"></i></a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom Text -->
+    <div class="text-center mt-4">
+      <p class="m-0">&copy; 2025 FitHack. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+<script src="app.js"></script>
+</body>
+</html>

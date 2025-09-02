@@ -1,0 +1,243 @@
+
+  body {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 25%, #0f3460 50%, #e94560 100%);
+    color: white; /* optional: makes text readable */
+    min-height: 100vh;
+  }
+html {
+  scroll-behavior: smooth;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+  .fit{
+    font-size: 1.7rem;
+  }
+  .lead{
+    font-size: 18px;
+  }
+  
+.stats-section {
+  background: #1a1a2e;
+}
+.reach{
+    font-size: 2.2rem;
+}
+.goal{
+    background: linear-gradient(-45deg, #1a1a2e, #16213e, #0f3460, #e94560);
+}
+        .programs-section {
+            background: #1a1a2e;
+            padding: 80px 0;
+            min-height: 100vh;
+        }
+
+        .programs-section h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 30px;
+            line-height: 1.2;
+        }
+
+        .programs-section .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-bottom: 50px;
+            max-width: 600px;
+        }
+
+      
+        
+        .program-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px 30px;
+            margin-bottom: 30px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            height: 100%;
+        }
+
+        .program-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .program-card.featured {
+            background: linear-gradient(135deg, #ff6b35, #f7931e);
+            color: white;
+        }
+
+        .program-card.featured:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(255, 107, 53, 0.4);
+        }
+
+        .program-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            opacity: 0.8;
+        }
+
+        .program-card h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .program-card p {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .learn-more-btn {
+            background: none;
+            border: none;
+            color: inherit;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            padding: 0;
+            transition: all 0.3s ease;
+        }
+
+        .learn-more-btn:hover {
+            opacity: 0.7;
+        }
+
+        .learn-more-btn i {
+            margin-left: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        .learn-more-btn:hover i {
+            transform: translateX(5px);
+        }
+
+        .services-section {
+         background: linear-gradient(135deg, #1a1a2e 0%, #16213e 25%, #0f3460 50%, #e94560 100%);
+            padding: 80px 0;
+            min-height: 100vh;
+        }
+
+        .services-section h2 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 50px;
+            line-height: 1.2;
+        }
+
+        .service-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 40px;
+            padding: 20px 0;
+        }
+
+        .service-icon {
+            background: #ff6b35;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+        @media (max-width: 768px) {
+            .programs-section h1 {
+                font-size: 2.5rem;
+            }
+            
+            .services-section h2 {
+                font-size: 2.2rem;
+            }
+            
+            .program-card {
+                padding: 30px 20px;
+            }
+        
+            
+            .metric-card {
+                position: static;
+                margin: 10px 0;
+                display: inline-block;
+            }
+        }
+.pro-card {
+  background-color: rgba(255, 107, 53, 0.1); /* Optional soft background */
+  border: 2px solid #ff6b35;
+}
+
+.pro-card h4,
+.pro-card h2 {
+  color: #ff6b35;
+}
+
+.pro-card ul {
+  color: #ffffff;
+}
+
+.pro-card hr {
+  border-color: #ff6b35;
+}
+/* Footer Background and Base Styles */
+footer {
+  background-color: #37383c;
+  color: #ffffff;
+  padding: 3rem 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Footer Heading Styling */
+footer h5 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+footer h5 .text-danger {
+  color: #ff4d4d !important;
+}
+
+/* Footer Paragraph */
+footer p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Footer Links */
+footer a {
+  color: #ffffff;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #ff4d4d;
+  text-decoration: none;
+}
+
+/* Social Icons */
+footer .bi {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+footer .bi:hover {
+  color: #ff4d4d;
+  transform: scale(1.2);
+}
+
+/* Bottom Copyright */
+footer .text-center p {
+  font-size: 0.85rem;
+  color: #aaa;
+  margin-top: 2rem;
+  border-top: 1px solid #555;
+  padding-top: 1rem;
+}
